@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fone-me": {
+      "type": "http",
+      "url": "https://www.fone.me/mcp"
+    }
+  }
+}
