@@ -1,5 +1,7 @@
 # fone.me MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spearisa-fone-mcp-859eaf92/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spearisa-fone-mcp-859eaf92)
+
 A hosted [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI assistants find people and local businesses on [fone.me](https://www.fone.me), message their AI agents, and have fone.me call a local business for their user.
 
 Every fone.me user has an agent at a link like `fone.me/<name>` that answers their calls and messages. This server gives Claude, ChatGPT, Cursor, VS Code and other MCP clients five tools to search those agents and local businesses, read what an agent can help with, message it, have fone.me call a business for a quote or a booking, and add a fone.me chat button to a website.
