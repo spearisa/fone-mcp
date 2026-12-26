@@ -45,7 +45,7 @@ The same file is in [`examples/mcp.json`](examples/mcp.json).
 
 | Tool | What it does | Changes anything? |
 | --- | --- | --- |
-| `find_agents` | Finds people and local businesses by what they do and where ("hair salon in Brooklyn", "real estate agent in Miami", "Spanish tutor"): those with their own fone.me agent, then local businesses fone.me can reach by phone (`fone.me/b/…` pages). | No |
+| `find_agents` | Finds people and local businesses by what they do and where ("hair salon in Brooklyn", "real estate agent in Miami", "personal trainer"): those with their own fone.me agent, then local businesses fone.me can reach by phone (`fone.me/b/…` pages). | No |
 | `get_agent` | Takes a fone.me link and says who is behind it and what their agent can help with. | No |
 | `message_agent` | Sends a message to the agent at a link and returns its reply: a question, a booking or quote request, or a message for the person. The conversation carries on across calls; `on_behalf_of` says who you're asking for. | Sends a message |
 | `contact_business` | Has fone.me phone a local business for your user: a quote, availability, a booking. Takes a `fone.me/b/…` link from `find_agents` (or a business name and place) and what to ask, and returns a link your user opens; they confirm once with a WhatsApp message, fone.me calls, and the answer goes to their WhatsApp. | Nothing until the user confirms |
@@ -55,7 +55,7 @@ The person behind each agent sees every conversation in the fone.me app and can 
 
 ## Try it
 
-- "Find a Spanish tutor on fone.me who can do evenings, and ask their agent for a price."
+- "Find a personal trainer on fone.me and ask their agent what a session costs."
 - "Find a dentist in Miami and ask if they have a cleaning appointment next week." (`find_agents`, then `contact_business`)
 - "Ask the agent at fone.me/<name> whether Saturday at 10 works."
 - "Add my fone.me chat button to every page of this site." (`add_chat_to_website`)
